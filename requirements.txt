@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+torch
+numpy
+redis
+requests
+pydantic
+mlflow
+prometheus-client
+streamlit
+pandas
+matplotlib
